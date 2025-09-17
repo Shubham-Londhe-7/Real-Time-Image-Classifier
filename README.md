@@ -25,7 +25,7 @@ pip install opencv-python tensorflow numpy
 Run the script:
 
 ``` bash
-python 221b6d47-0ef1-4a38-acc3-ed7f8aad9a2f.py
+python RealTimeImageClassification.py
 ```
 
 Press **'q'** to exit the window.
@@ -33,7 +33,7 @@ Press **'q'** to exit the window.
 ## 📂 File Structure
 
     .
-    ├── 221b6d47-0ef1-4a38-acc3-ed7f8aad9a2f.py  # Main script
+    ├── RealTimeImageClassification.py  # Main script
     └── README.md                                # This documentation
 
 ## ⚙️ How It Works
